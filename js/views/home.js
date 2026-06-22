@@ -31,7 +31,7 @@ export default async function renderHome(container, query) {
         </div>
         <div class="hero-image-wrapper">
           <div class="hero-image-container">
-            <img src="images/power_sprayer.png" alt="Lu Shyoung LS-30 Plunger Pump on stand">
+            <img src="/images/power_sprayer.png" alt="Lu Shyoung LS-30 Plunger Pump on stand">
             <div class="hero-badge">
               <span class="hero-badge-number">45</span>
               <span class="hero-badge-text">Bar Max Working Pressure</span>

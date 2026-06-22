@@ -10,7 +10,7 @@ const INITIAL_PRODUCTS = [
     category: "Power Sprayers",
     price: 28500.00,
     stock: 12,
-    image: "images/power_sprayer.png",
+    image: "/images/power_sprayer.png",
     specs: {
       "Flow Rate": "30 L/min",
       "Working Pressure": "20-45 kgf/cm²",
@@ -27,7 +27,7 @@ const INITIAL_PRODUCTS = [
     category: "Power Sprayers",
     price: 21500.00,
     stock: 15,
-    image: "images/power_sprayer.png",
+    image: "/images/power_sprayer.png",
     specs: {
       "Flow Rate": "22 L/min",
       "Working Pressure": "15-35 kgf/cm²",
@@ -44,7 +44,7 @@ const INITIAL_PRODUCTS = [
     category: "Power Sprayers",
     price: 24800.00,
     stock: 8,
-    image: "images/power_sprayer.png",
+    image: "/images/power_sprayer.png",
     specs: {
       "Flow Rate": "26 L/min",
       "Working Pressure": "15-40 kgf/cm²",
@@ -61,7 +61,7 @@ const INITIAL_PRODUCTS = [
     category: "Power Sprayers",
     price: 34200.00,
     stock: 5,
-    image: "images/power_sprayer.png",
+    image: "/images/power_sprayer.png",
     specs: {
       "Flow Rate": "36 L/min",
       "Working Pressure": "20-50 kgf/cm²",
@@ -78,7 +78,7 @@ const INITIAL_PRODUCTS = [
     category: "Power Sprayers",
     price: 44500.00,
     stock: 4,
-    image: "images/power_sprayer.png",
+    image: "/images/power_sprayer.png",
     specs: {
       "Flow Rate": "45 L/min",
       "Working Pressure": "20-50 kgf/cm²",
@@ -95,7 +95,7 @@ const INITIAL_PRODUCTS = [
     category: "Power Sprayers",
     price: 56000.00,
     stock: 3,
-    image: "images/power_sprayer.png",
+    image: "/images/power_sprayer.png",
     specs: {
       "Flow Rate": "50 L/min",
       "Working Pressure": "20-60 kgf/cm²",
@@ -112,7 +112,7 @@ const INITIAL_PRODUCTS = [
     category: "Knapsack Sprayers",
     price: 14500.00,
     stock: 20,
-    image: "images/knapsack_sprayer.png",
+    image: "/images/knapsack_sprayer.png",
     specs: {
       "Engine Type": "2-Stroke Petrol Engine",
       "Tank Capacity": "20 Liters",
@@ -129,7 +129,7 @@ const INITIAL_PRODUCTS = [
     category: "Knapsack Sprayers",
     price: 17200.00,
     stock: 14,
-    image: "images/knapsack_sprayer.png",
+    image: "/images/knapsack_sprayer.png",
     specs: {
       "Engine Type": "4-Stroke Low Emission",
       "Tank Capacity": "25 Liters",
@@ -146,7 +146,7 @@ const INITIAL_PRODUCTS = [
     category: "Knapsack Sprayers",
     price: 3200.00,
     stock: 45,
-    image: "images/knapsack_sprayer.png",
+    image: "/images/knapsack_sprayer.png",
     specs: {
       "Operation": "Manual Lever Pump",
       "Tank Capacity": "16 Liters",
@@ -163,7 +163,7 @@ const INITIAL_PRODUCTS = [
     category: "Battery Spray Pumps",
     price: 7800.00,
     stock: 30,
-    image: "images/battery_sprayer.png",
+    image: "/images/battery_sprayer.png",
     specs: {
       "Battery Type": "12V 8Ah Sealed Lead-Acid",
       "Tank Capacity": "16 Liters",
